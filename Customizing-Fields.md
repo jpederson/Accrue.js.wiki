@@ -34,7 +34,11 @@ The rate can be either an `input[type=text]` or `select` tag. Any of these class
 ```html
 <input type="text" class="rate" value="7%">
 <input type="text" class="accrue-rate" value="7%">
-<select class="rate"><option value="7">7%</option><option value="8">8%</option></select>
+<!-- or use a select list -->
+<select class="rate">
+  <option value="7">7%</option>
+  <option value="8">8%</option>
+</select>
 ```
 
 *****
@@ -45,12 +49,13 @@ This follows all the same requirements as the rate field, except that the field 
 
 ```html
 <input type="text" class="rate_compare" value="3%">
+<input type="text" class="accrue-rate_compare" value="3%">
+<!-- or use a select list -->
 <select class="rate_compare">
   <option value="3">3%</option>
   <option value="4">4%</option>
 </select>
-<input type="text" class="accrue-rate_compare" value="3%">
-<!-- OR, you may want to hide the rate you're comparing their existing rate to -->
+<!-- or use a hidden input -->
 <input type="hidden" name="rate_compare" value="3%">
 ```
 
@@ -64,12 +69,13 @@ The term field can be an `input[type=text]` or `select` tag. Any of these classe
 
 ```html
 <input type="text" class="term" value="36m">
+<input type="text" class="accrue-term" value="36m">
+<input type="text" name="term" value="36m">
+<!-- or use a select list -->
 <select class="term">
   <option value="36m">36 months</option>
   <option value="4y">4 years</option>
 </select>
-<input type="text" class="accrue-term" value="36m">
-<input type="text" name="term" value="36m">
 ```
 
 *****
@@ -80,11 +86,12 @@ The term field can be an `input[type=text]` or `select` tag. Any of these classe
 
 ```html
 <input type="text" class="term_compare" value="36m">
+<input type="text" name="term_compare" value="36m">
+<!-- or use a select list -->
 <select class="term_compare">
   <option value="36m">36 months</option>
   <option value="4y">4 years</option>
 </select>
-<input type="text" name="term_compare" value="36m">
 ```
 
 *****
