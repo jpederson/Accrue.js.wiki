@@ -36,6 +36,8 @@ The `term` property is treated differently than the other two properties. It wil
 
 ### Response Format (JSON)
 
+The call above would produce the following JSON response.
+
 ```json
 {
   num_payments:                 36,
