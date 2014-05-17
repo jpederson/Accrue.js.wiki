@@ -15,7 +15,19 @@ $(".calculator-compare").accrue({
 Plugin options allow you to customize the output of the calculation results.
 
 ```js
+$(".calculator-compare").accrue({
+  mode: "compare",
 
+  // set the result output element
+  response_output_div: ".results",
+
+  // set the response format
+  response_compare: "Save $%savings% in interest!",
+
+  // set the error text
+  error_text: "Please fill in all fields.",
+
+});
 ```
 
 Consult the plugin options documentation for more details on customizing the output of the calculators.
