@@ -1,6 +1,6 @@
-#### [Getting Started](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
+#### [Introduction](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
 
-#### Calculation Modes
+#### Modes
 
 - [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
 - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
