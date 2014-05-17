@@ -1,3 +1,5 @@
+#### Documentation
+
 - [Getting Started](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
 - Modes
   - [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
