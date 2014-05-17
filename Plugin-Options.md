@@ -41,7 +41,7 @@ $( selector ).accrue({
 
 ### `mode`
 
-The mode option has 3 settings: basic (default), compare, or amortization. The demos above illustrate the difference between the modes.
+The mode option has 3 settings: `basic` (default), `compare`, or [`amortization`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization).
 
 *****
 
