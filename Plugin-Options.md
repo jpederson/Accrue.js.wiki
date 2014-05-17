@@ -112,7 +112,7 @@ Adjust the message that displays when any one of the inputs isn't populated.
 
 *****
 
-### `callback( elem )`
+#### `callback( elem )`
 
 Provide a callback function with code to be executed whenever a calculation occurs. Use this to add animations to the divs or update a separate response div with your own formatted response. Here's an example of how you'd set up a callback:
 
@@ -134,4 +134,8 @@ $(".calculator").accrue({
 });
 ```
 
-If you have any requests for new features, post an issue and I'd be happy to consider adding to accrue to accommodate your needs as well.
+*****
+
+### Suggest New Options
+
+If you have any requests for new options you'd like to see here, post an issue and I'd be happy to strongly consider adding them.
