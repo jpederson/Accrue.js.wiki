@@ -3,4 +3,4 @@ This wiki was created to separate out the documentation of Accrue.js that used t
 ## Table of Contents
 
 - [Home](https://github.com/jpederson/Accrue.js/wiki/home/)
--- [Getting Started](https://github.com/jpederson/Accrue.js/wiki/getting-started)
+  - [Getting Started](https://github.com/jpederson/Accrue.js/wiki/getting-started)
