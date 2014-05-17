@@ -54,7 +54,7 @@ This follows all the same requirements as the rate field, except that the field 
 <input type="hidden" name="rate_compare" value="3%">
 ```
 
-Note the `select` list. This could be used to create a picklist of credit score ranges and the rate that your financial institutions' loan would be at for that score range - this would allow your website visitors to see how much they could save in interest if they got their loan from you.
+Note the `select` list. This could be used to create a picklist of credit score ranges and you'd set the rate that your financial institutions' loan would be at for each score range - this way your calculations could be more accurate based on credit scores.
 
 *****
 
