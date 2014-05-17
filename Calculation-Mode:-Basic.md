@@ -1,10 +1,12 @@
-## Basic Loan Calculator
+### Basic Implementation
 
-Basic mode grabs three values from the form, and returns general information about a loan. The available pieces of information are loan amount, total payments, total interest, and monthly payment amount. This is the default mode used by accrue.js
+Basic mode grabs three values from the form, and returns general information about a loan. The available pieces of information are loan amount, total payments, total interest, and monthly payment amount. This is the default mode used by accrue.js. If you haven't specified your own fields, it will add the three required fields into the div for you.
 
 ```js
 $(".calculator-loan").accrue();
 ```
+
+*****
 
 ### Formatting Output
 
