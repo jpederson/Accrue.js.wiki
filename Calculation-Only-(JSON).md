@@ -14,7 +14,7 @@ var loan_info = $.loanInfo({
 console.log( loan_info );
 ```
 
-The numbers in the snippet above are populated just as an example of the type of input this function could accept. The default values for all of the object properties is 0
+The numbers in the snippet above are populated just as an example of the type of input this function could accept. The default values for all of the object properties is `0`
 
 *****
 
@@ -22,15 +22,15 @@ The numbers in the snippet above are populated just as an example of the type of
 
 #### `amount`
 
-The amount property can contain any characters. All but the numbers 0123456789 and dots . will be stripped out, so that no errors can occur - even when those wonderful users enter characters that have no place in math equations.
+The `amount` property can contain any characters. All but the numbers `0123456789` and dots `.` will be stripped out, so that no errors can occur - even when those wonderful users enter characters that have no place in math equations. :smile:
 
 #### `rate`
 
-The rate property will get the same cleaning treatment as the amount, so no worries when it comes to bad math characters. The function expects the rate to be APR.
+The `rate` property will get the same cleaning treatment as the amount, so no worries when it comes to bad math characters. The function expects the rate to be the **Annual** Percentage Rate.
 
 #### `term`
 
-The term property is treated differently than the other two properties. It will take values of either years or months, and will assume months. Specify these values by entering a number and then either m (months) or y (years) - though the letter is not required, and if only a number is passed, it's assumed to be a month count, or number of payments.
+The `term` property is treated differently than the other two properties. It will take values of either years or months, and will assume months. Specify these values by entering a number and then either `m` (months) or `y` (years) - though the letter is not required, and if only a number is passed, it's assumed to be a month count, or number of payments.
 
 *****
 
