@@ -1,7 +1,7 @@
 - [Getting Started](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
 - Modes
-  - [Basic](https://github.com/jpederson/Accrue.js/wiki/Calculation-Mode:-Basic)
-  - Comparison
+  - [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
+  - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
   - Amortization
 - Customization
   - Plugin Options
