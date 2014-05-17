@@ -3,7 +3,7 @@
 #### Usage
 
 - [Basic Loan Calculator](https://github.com/jpederson/Accrue.js/wiki/Basic-Loan-Calculator)
-- [Interest Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
+- [Interest Comparison](https://github.com/jpederson/Accrue.js/wiki/Interest-Comparison-Calculator)
 - [Amortization Schedule](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 - [Calculation Only (JSON)](https://github.com/jpederson/Accrue.js/wiki/Calculation-Only-(JSON))
 
