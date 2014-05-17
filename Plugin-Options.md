@@ -43,7 +43,7 @@ Read on for more information about each of the options above.
 
 #### `mode`
 
-The mode option has 3 settings: [`basic`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic) (default), [`compare`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Compare), or [`amortization`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization).
+The mode option has 3 settings: [`basic`](https://github.com/jpederson/Accrue.js/wiki/Basic Loan Calculator) (default), [`compare`](https://github.com/jpederson/Accrue.js/wiki/Interest-Comparison-Calculator), or [`amortization`](https://github.com/jpederson/Accrue.js/wiki/Amortization-Schedule-Calculator).
 
 *****
 
