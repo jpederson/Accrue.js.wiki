@@ -5,4 +5,4 @@
   - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 - Customization
   - [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options)
-  - Customizing Fields
+  - [Customizing Fields](https://github.com/jpederson/Accrue.js/wiki/Customizing-Fields)
