@@ -39,17 +39,17 @@ $( selector ).accrue({
 
 #### `mode`
 
-> The mode option has 3 settings: [`basic`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic) (default), [`compare`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Compare), or [`amortization`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization).
+The mode option has 3 settings: [`basic`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic) (default), [`compare`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Compare), or [`amortization`](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization).
 
 *****
 
 #### `operation`
 
-> The operation option has two settings: `keyup` and `button`.
-> 
-> The `keyup`, the default option, will do the calculation when the user changes a value in an input.
-> 
-> The `button` option forces a button to be displayed in the form that must be clicked in order to do the calculation.
+The operation option has two settings: `keyup` and `button`.
+
+The `keyup`, the default option, will do the calculation when the user changes a value in an input.
+
+The `button` option forces a button to be displayed in the form that must be clicked in order to do the calculation.
 
 *****
 
