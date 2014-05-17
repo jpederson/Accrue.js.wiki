@@ -1,4 +1,4 @@
-#Getting Started with Accrue.js
+### Getting Started with Accrue.js
 
 The only file you need (besides a jQuery library) is jquery.accrue.min.js. The included css file is only for the example page. The intent is that you specify your own styles, and it will be nice that you don't have to override any of my crap. :)
 
