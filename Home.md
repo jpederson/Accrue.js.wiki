@@ -1,6 +1,6 @@
 ### Accrue.js Documentation
 
-This wiki is designed to help you learn how to integrate Accrue.js into your project. Use the navigation to the right to visit the various areas of the documentation.
+This wiki is designed to help you learn how to integrate Accrue.js into your project. Use the menu at the right to navigate the documentation.
 
 *****
 
