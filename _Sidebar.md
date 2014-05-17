@@ -2,7 +2,7 @@
 - Modes
   - [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
   - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
-  - Amortization
+  - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 - Customization
   - Plugin Options
   - Customizing Fields
