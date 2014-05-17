@@ -2,5 +2,8 @@ This wiki was created to separate out the documentation of Accrue.js that used t
 
 ## Table of Contents
 
-- [Home](https://github.com/jpederson/Accrue.js/wiki/home/)
-  - [Getting Started](https://github.com/jpederson/Accrue.js/wiki/getting-started)
+- [Getting Started](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
+- [Modes](https://github.com/jpederson/Accrue.js/wiki/Modes)
+  - [Basic](https://github.com/jpederson/Accrue.js/wiki/Modes-Basic)
+  - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Modes-Comparison)
+  - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Modes-Amortization)
