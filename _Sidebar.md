@@ -10,3 +10,4 @@
 
 - [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options)
 - [Customizing Fields](https://github.com/jpederson/Accrue.js/wiki/Customizing-Fields)
+- [Calculation Only (JSON)](https://github.com/jpederson/Accrue.js/wiki/Calculation-Only-(JSON))
