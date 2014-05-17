@@ -14,12 +14,19 @@ You can change the way that accrue outputs the results from this by passing some
 
 ```js
 $(".calculator-loan").accrue({
+
+  // set the output element
   response_output_div: ".results",
+
+  // set the response format
   response_basic: 
     '<p><strong>Monthly Payment:</strong><br>$%payment_amount%</p>'+
     '<p><strong>Number of Payments:</strong><br>%num_payments%</p>'+
     '<p><strong>Total Payments:</strong><br>$%total_payments%</p>'+
     '<p><strong>Total Interest:</strong><br>$%total_interest%</p>',
+
+  // set error text for when one of the fields is empty or invalid.
   error_text: "Please fill in all fields."
+
 });
 ```
