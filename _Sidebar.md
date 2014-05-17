@@ -1,13 +1,13 @@
 #### [Home](https://github.com/jpederson/Accrue.js/wiki)
 
-#### Modes
+#### Usage
 
 - [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
 - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
 - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 
-#### Customization
+#### Advanced
 
-- [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options)
 - [Customizing Fields](https://github.com/jpederson/Accrue.js/wiki/Customizing-Fields)
+- [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options)
 - [Calculation Only (JSON)](https://github.com/jpederson/Accrue.js/wiki/Calculation-Only-(JSON))
