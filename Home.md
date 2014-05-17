@@ -1,9 +1,16 @@
-This wiki was created to separate out the documentation of Accrue.js that used to be in the repo itself, so that it's easier to navigate and more well-organized.
+This wiki is designed to help you learn how to integrate Accrue.js into your project.
 
-## Table of Contents
+### Documentation
 
 - [Getting Started](https://github.com/jpederson/Accrue.js/wiki/Getting-Started)
-- [Modes](https://github.com/jpederson/Accrue.js/wiki/Modes)
-  - [Basic](https://github.com/jpederson/Accrue.js/wiki/Modes-Basic)
-  - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Modes-Comparison)
-  - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Modes-Amortization)
+- Calculation Modes
+  - Basic
+  - Comparison
+  - Amortization
+- Customization
+  - Plugin Options
+  - Customizing Fields
+
+### Contributing
+
+Have a cool feature you added to Accrue? Fork me and submit a pull request, I'll certainly accept any improvements that I agree would be useful to other developers who use Accrue.
