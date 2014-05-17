@@ -1,1 +1,1 @@
-See it in action at [accruejs.com](http://accruejs.com). Built with care for free by [James Pederson](http://jpederson.com).
+See it in action at [AccrueJS.com](http://accruejs.com). Built with care for free by [James Pederson](http://jpederson.com).
