@@ -8,4 +8,6 @@ $(".calculator-amortization").accrue({
 });
 ```
 
-Check out the [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options) to find out how to customize the output or change other settings.
+*****
+
+See the [plugin options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options) to find out more about how to customize the output or change other settings.
