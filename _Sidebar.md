@@ -1,10 +1,10 @@
 #### [Home](https://github.com/jpederson/Accrue.js/wiki)
 
-#### Uses
+#### Usage
 
-- [Basic](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
-- [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
-- [Amortization](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
+- [Basic Loan Calculator](https://github.com/jpederson/Accrue.js/wiki/Mode:-Basic)
+- [Interest Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
+- [Amortization Schedule](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 - [Calculation Only (JSON)](https://github.com/jpederson/Accrue.js/wiki/Calculation-Only-(JSON))
 
 #### Advanced
