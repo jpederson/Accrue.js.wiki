@@ -29,7 +29,7 @@ Generally, this should be an `input[type=text]` (though select lists are also de
 
 ### Rate Input
 
-The rate can be either an input[type=text] or select. Any of these classes or names will work (in order of detection):
+The rate can be either an `input[type=text]` or `select` tag. Any of these classes or names will work (in order of detection):
 
 ```html
 <input type="text" class="rate" value="7%">
@@ -41,7 +41,7 @@ The rate can be either an input[type=text] or select. Any of these classes or na
 
 ### Comparison Rate Input
 
-This follows all the same requirements as the rate field, except that the field name or class must be rate_compare. Any of these classes or names will work (in order of detection):
+This follows all the same requirements as the rate field, except that the field name or class must be `rate_compare`. Any of these classes or names will work (in order of detection):
 
 ```html
 <input type="text" class="rate_compare" value="3%">
@@ -60,7 +60,7 @@ Note the `select` list. This could be used to create a picklist of credit score 
 
 ### Term Input
 
-The term field can be an `input[type=text]` or select tag. Any of these classes or names will work (in order of detection):
+The term field can be an `input[type=text]` or `select` tag. Any of these classes or names will work (in order of detection):
 
 ```html
 <input type="text" class="term" value="36m">
