@@ -4,5 +4,5 @@
   - [Comparison](https://github.com/jpederson/Accrue.js/wiki/Mode:-Comparison)
   - [Amortization](https://github.com/jpederson/Accrue.js/wiki/Mode:-Amortization)
 - Customization
-  - Plugin Options
+  - [Plugin Options](https://github.com/jpederson/Accrue.js/wiki/Plugin-Options)
   - Customizing Fields
