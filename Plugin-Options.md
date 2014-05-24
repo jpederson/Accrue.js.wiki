@@ -106,6 +106,8 @@ Adjust the message that displays when outputting `mode: 'compare'` calculations.
 - `%loan_2_total_payments%`
 - `%loan_2_total_interest%`
 
+The user loan information is found in `loan_1_[...]` and the comparison loan is in `loan_2_[...]`.
+
 *****
 
 #### `error_text`
