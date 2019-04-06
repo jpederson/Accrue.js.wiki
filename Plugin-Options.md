@@ -6,6 +6,7 @@ I pulled from the best options plugin templates to provide the most flexible plu
 $( selector ).accrue({
   mode: "basic",
   operation: "keyup",
+  currency: "USD",
   default_values: {
     amount: "$7,500",
     rate: "7%",
@@ -54,6 +55,12 @@ The operation option has two settings: `keyup` and `button`.
 The `keyup`, the default option, will do the calculation when the user changes a value in an input.
 
 The `button` option forces a button to be displayed in the form that must be clicked in order to do the calculation.
+
+*****
+
+#### `currency`
+
+Internationalized currency support (new in v0.1.0). Enter 3-character currency code, and let the [Intl](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat) functions of javascript format your numbers for you.
 
 *****
 
